@@ -1,0 +1,12 @@
+[application]
+
+config/name="GDSpellGuard Development"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/gd_spell_guard/plugin.cfg")
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+
